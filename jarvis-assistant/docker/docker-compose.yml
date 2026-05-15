@@ -1,0 +1,40 @@
+services:
+  jarvis:
+    build: .
+    image: jarvis:latest
+    privileged: true
+    # ports:
+      # - "3000:3000"
+      # - "4040:4040"  # Spark UI for ETL job monitoring
+      # - "8080:8080"  # Spark standalone master UI
+      # - "8888:8888"  # Jupyter notebook for ETL development
+      # - "5678:5678"  # Debug port for ETL jobs
+    volumes:
+      - .:/home/jarvis
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ~/.ssh:/home/jarvis/.ssh:ro
+      - ~/.aws:/home/jarvis/.aws
+      - ~/.config/gcloud:/home/jarvis/.config/gcloud
+      - ~/.gitconfig:/home/jarvis/.gitconfig:ro
+      - ~/.m2:/home/jarvis/.m2
+      - ~/.terraform.d:/home/jarvis/.terraform.d
+    env_file:
+      - jarvis.env
+    environment:
+      - USER=jarvis
+      - HOME=/home/jarvis
+      - TERM=xterm-256color
+      - FORCE_COLOR=1
+      - COLORTERM=truecolor
+    command: >
+      bash -c "
+        sudo chmod 666 /var/run/docker.sock 2>/dev/null || true;
+        exec /bin/bash
+      "
+  # portproxy:
+  #   image: alpine/socat
+  #   command: tcp-listen:8233,fork,reuseaddr tcp-connect:jarvis:8233
+  #   ports:
+  #     - "8233:8233"
+  #   depends_on:
+  #     - jarvis

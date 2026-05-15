@@ -1,0 +1,11 @@
+# GitHub Repositories for Weekly Release
+# Format: One repository URL per line
+# Example: https://github.com/CBX1/repository-name
+
+https://github.com/CBX1/backend
+https://github.com/CBX1/python-backend
+https://github.com/CBX1/frontend
+https://github.com/CBX1/rpa-backend
+https://github.com/CBX1/hermes
+https://github.com/CBX1/cbx1-tap-hotglue
+https://github.com/CBX1/cbx1-target-hotglue

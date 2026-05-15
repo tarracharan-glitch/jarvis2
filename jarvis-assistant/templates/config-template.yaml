@@ -1,0 +1,40 @@
+# Personal Jarvis Configuration
+# Copy this to: docs/personal/config.yaml
+
+user:
+  name: "Your Name"
+  timezone: "UTC"  # e.g., IST (UTC+5:30), PST, EST
+
+workspace:
+  # Use ${JARVIS_HOME} environment variable or replace with your absolute path
+  repos_directory: "${JARVIS_HOME}/repos"
+  journal_directory: "${JARVIS_HOME}/journal/personal"
+
+aws:
+  default_profile: "default"
+  prod_profile: "production"
+  nonprod_profile: "nonprod"
+
+pr_review:
+  rules_file: "docs/personal/pr-review-rules.md"
+  auto_acknowledge_comments: true
+  require_all_checks_pass: true
+
+git:
+  default_branch: "main"
+  worktree_pattern: "../{repo}-{branch}"
+  always_use_worktree: true
+
+integrations:
+  slack:
+    enabled: false
+    workspace: ""
+  notion:
+    enabled: false
+  ticktick:
+    enabled: false
+  mongodb:
+    qa_enabled: false
+    prod_enabled: false
+  cloudwatch:
+    enabled: false

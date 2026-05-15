@@ -1,0 +1,40 @@
+description = "Interactive assistant for creating new slash commands"
+prompt = """
+**Creating a new slash command...**
+
+I'll help you create a new slash command for your personal use. Let me gather the details:
+
+**Step 1: Command Name**
+What would you like to name your command? (This will be used as `/command-name`)
+
+**Naming Convention:**
+- **Commands (c-*)**: Use `c-<action>-<subject>` format
+  - Examples: `c-sync-repos`, `c-create-tech-content`, `c-pr-review`
+  - Action verbs: sync, create, update, review, etc.
+  - Subject: what the action operates on
+- **Roles (r-*)**: Use `r-<role-name>` format
+  - Examples: `r-tech-speaker`, `r-backend`, `r-frontend`
+  - Role name should be descriptive and concise
+
+**Step 2: Command Purpose**
+What should this command achieve? Describe its primary function and use case.
+
+**Step 3: Command Response**
+What should happen when you run this command? Should it:
+- Display static information?
+- Switch context/mode?
+- Trigger specific actions?
+- Start an interactive process?
+
+**Next Steps:**
+Once you provide these details, I'll:
+1. Create the command file in the correct format
+2. Show you the generated command structure
+3. Save it to your commands directory
+
+**Command File Location:** `${JARVIS_HOME}/.claude/commands/`
+**File Format:** `[command-name].md` with YAML frontmatter
+
+
+Please start by telling me what you'd like your new command to be called and what it should do.
+"""

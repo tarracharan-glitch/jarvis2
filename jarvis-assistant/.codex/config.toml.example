@@ -1,0 +1,28 @@
+# personal memory setup (requires `pip install mcp-server-vector-memory` and `uvx`)
+[mcp_servers.vector-memory] 
+command =  "uvx"
+args =  ["mcp-server-vector-memory"]
+startup_timeout_sec = 20
+
+[mcp_servers.context7]
+args = ["-y", "@upstash/context7-mcp"]
+command = "npx"
+
+# PROFILES (default to full-auto)
+show_raw_agent_reasoning = true
+profile = "full_auto_agent"
+
+[profiles.full_auto_agent]
+approval_policy = "on-failure"
+sandbox_mode    = "workspace-write"
+network_access = true
+
+[profiles.interactive_agent]
+network_access = true
+approval_policy = "on-request"
+sandbox_mode    = "workspace-write"
+
+[profiles.read_only_agent]
+approval_policy = "on-request"
+sandbox_mode    = "read-only"
+network_access = true

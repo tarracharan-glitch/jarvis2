@@ -1,0 +1,33 @@
+description = "Create root cause analysis document for incident write-up"
+prompt = """
+
+# Kickoff RCA - Root Cause Analysis
+
+Document incidents with structured RCA.
+
+## File Flow
+
+- **If debugging session/task exists:** Add `## Root Cause Analysis` section
+- **Otherwise:** Create `debugging-sessions/YYYY-MM-DD_<incident_slug>_rca.md`
+- Link from daily note and related task files
+- Use `Related` section for cross-links
+
+## Template
+
+```markdown
+# <incident title>
+
+<concise description of scope and impact>
+
+## Tags
+
+rca, incident, <extra_tags>
+
+## Related
+
+- [[daily_YYYY-MM-DD]]
+- [[YYYY-MM-DD/NNN-task-name/task]]
+
+
+{{args}}
+"""

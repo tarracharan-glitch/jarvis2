@@ -1,0 +1,19 @@
+{
+    "tools": {
+        "truncateToolOutputThreshold": 200000
+    },
+    "general": {},
+    "security": {
+        "folderTrust": {
+            "enabled": true
+        }
+    },
+    "ui": {
+        "footer": {
+            "hideSandboxStatus": true,
+            "hideContextPercentage": false
+        },
+        "showCitations": true,
+        "useFullWidth": true
+    }
+}

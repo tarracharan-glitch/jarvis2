@@ -1,0 +1,40 @@
+{
+  "users": [
+    { "name": "Aanika Atluri", "github_username": "aanikaatluri", "slack_id": "U0929NCR79V" },
+    { "name": "Abhinav Yajurvedi", "github_username": "abhinavyajurvedi", "slack_id": "" },
+    { "name": "Abu Osama", "github_username": "Abu1Osama", "slack_id": "U06AB4WJFA6" },
+    { "name": "Anirudh Vitala", "github_username": "abvitala", "slack_id": "U072C7N2K16" },
+    { "name": "Adarsh Nayak", "github_username": "AdarshaNayak", "slack_id": "U06MMAH8277" },
+    { "name": "Arun Kumar G", "github_username": "arun73", "slack_id": "U06MR0ZNFNF" },
+    { "name": "Ashutosh Shah", "github_username": "ashushah2032", "slack_id": "U0874HNTHJA" },
+    { "name": "Ashvin Bhat", "github_username": "ashvinbhat", "slack_id": "U087DMMGP4L" },
+    { "name": "Chinmay Hebbar", "github_username": "cheese-cracker", "slack_id": "U077WMHL146" },
+    { "name": "Diksha Nagpal", "github_username": "dikshanagpal", "slack_id": "U071RRL7Y5S" },
+    { "name": "Sanchit Jaiswal", "github_username": "e1sidy", "slack_id": "U07KQLSV4R4" },
+    { "name": "G V Sandeep", "github_username": "gvsandeep2647", "slack_id": "U080LT55S8Z" },
+    { "name": "Harshita", "github_username": "harshita-cobuilder", "slack_id": "U080B5U5E9H" },
+    { "name": "Hrishi Preetham GL", "github_username": "Hrishi14303", "slack_id": "U086WLBFG6B" },
+    { "name": "Manraj Bevli", "github_username": "manrajbevli", "slack_id": "" },
+    { "name": "Mobeen", "github_username": "mobeen2012", "slack_id": "U0A2HGPD03T" },
+    { "name": "Nagumalli Vinay", "github_username": "nagumalli", "slack_id": "U0874HNUK9U" },
+    { "name": "Neeraj G", "github_username": "NeerajG03", "slack_id": "U06CXTQCB4G" },
+    { "name": "Param Aggarwal", "github_username": "paramaggarwal", "slack_id": "U067L21QAP2" },
+    { "name": "Parul Bhatti", "github_username": "pbhatti", "slack_id": "" },
+    { "name": "Pranjal Singh", "github_username": "pranjaltech", "slack_id": "" },
+    { "name": "Satwik Dai", "github_username": "satwik-dai", "slack_id": "U09HZH5TT60" },
+    { "name": "Shamik Karkhanis", "github_username": "shamikkarkhanis", "slack_id": "U08SD4N7ZEV" },
+    { "name": "Sriya Muppidi", "github_username": "SriyaMuppidi", "slack_id": "U07SK4QTL4V" },
+    { "name": "Subash Chandran Thirumaran", "github_username": "subash-thirumaran", "slack_id": "U08EML9L6EN" },
+    { "name": "Suraj Kotta", "github_username": "surajkotta1997", "slack_id": "" },
+    { "name": "Vinayak Bharadwaj", "github_username": "vinayak-bharadwaj", "slack_id": "U0A3218F20K" },
+    { "name": "Vineeth C M", "github_username": "vineethcmps", "slack_id": "U08QY492PJQ" },
+    { "name": "Vivek Lakhera", "github_username": "vivek-lakhera07", "slack_id": "U073WEX03UN" }
+  ],
+  "release_captains": [
+    "Arun Kumar G",
+    "Sriya Muppidi",
+    "Ashvin Bhat"
+  ],
+
+  "last_updated": "2024-12-22"
+}

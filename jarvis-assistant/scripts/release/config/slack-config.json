@@ -1,0 +1,11 @@
+{
+  "channel_id": "C06PTALB6PQ",
+  "channel_name": "dev",
+  "workspace": "different-ai",
+
+  "_comment": "SLACK_BOT_TOKEN must be set in environment (Jarvis loads this automatically)",
+  "_comment2": "Get channel_id by right-clicking channel in Slack → View channel details → scroll to bottom",
+  "_comment3": "workspace is the subdomain from your Slack URL (e.g., different-ai from different-ai.slack.com)",
+
+  "last_updated": "2024-12-28"
+}

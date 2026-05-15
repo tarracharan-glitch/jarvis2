@@ -1,0 +1,9 @@
+
+description = "Sync all the prompts and commands from Claude to Gemini"
+prompt = """
+# Syncing Claude to Gemini
+
+Sync all the prompts and commands from Claude to Gemini
+Use .gemini/commands/convert-all-claude-commands.sh to just do a bulk conversion
+Use .gemini/commands/convert-claude-to-toml.sh to convert a single file
+"""

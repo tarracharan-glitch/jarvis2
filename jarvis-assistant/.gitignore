@@ -1,0 +1,50 @@
+# Personal subdirectories - for mixed shared/personal content
+.claude/commands/personal/
+docs/personal/
+learnings/personal/
+scripts/personal/
+
+# Entirely personal directories - never contain shared content
+# Note: tasks/ has its own .gitignore to preserve templates/
+research/
+repos/
+journal/
+exports/
+debugging-sessions/
+tasks/*
+!tasks/.gitkeep
+!tasks/templates/
+
+# Local MCP credentials (contains sensitive authentication)
+.mcp.json
+
+# Keep template directory structure
+!templates/
+
+# notes
+notes/
+!notes/.gitkeep
+
+# Codex - ignore everything except prompts, skills, and config example
+.codex/*
+!.codex/.gitkeep
+!.codex/prompts/
+!.codex/prompts/**
+!.codex/skills/
+!.codex/skills/**
+!.codex/config.toml.example
+
+# Gemini - ignore runtime data
+.gemini/tmp/
+.gemini-clipboard
+
+# Store for MCP with comments (contains secrets)
+store.mcp.jsonc
+.store.mcp.jsonc
+
+# Java
+allure-results
+
+# Python
+__pycache__/
+*.pyc

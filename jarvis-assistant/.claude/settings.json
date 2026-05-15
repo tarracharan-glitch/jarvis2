@@ -1,0 +1,11 @@
+{
+    "fileAccess": {
+        "blockedPatterns": [
+            "**/.env",
+            "**/.env.*",
+            "**/secrets.*",
+            "**/*.key",
+            "**/*.pem"
+        ]
+    }
+}
